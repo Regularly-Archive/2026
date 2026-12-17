@@ -1,0 +1,49 @@
+<svg class="icon-definitions" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="icon-brand" viewBox="0 0 64 76">
+      <path fill="none" stroke="currentColor" stroke-width="2" d="M22 14A25 25 0 0 0 19 58M41 14A25 25 0 0 1 45 58M16 13Q2 24 4 37M48 13Q62 24 60 37"/>
+      <path fill="currentColor" fill-rule="evenodd" d="M32 0L36 14L34 45L32 49L30 45L28 14ZM32 8L31 18L32 42L33 18ZM9 26Q14 36 24 39L28 48Q18 44 9 26M55 26Q50 36 40 39L36 48Q46 44 55 26M15 44L26 51L32 47L38 51L49 44L41 54L35 55L32 61L29 55L23 54ZM32 61L35 65L32 75L29 65Z"/>
+      <path stroke="currentColor" d="M22 25L25 36M42 25L39 36M10 54L23 62M54 54L41 62"/>
+    </symbol>
+    <g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <symbol id="icon-music" viewBox="0 0 24 24"><path d="M9 17V5l11-2v12M9 9l11-2M9 17a3.5 2.6-15 1 1-7 1.5A3.5 2.6-15 1 1 9 17M20 15a3.5 2.6-15 1 1-7 1.5A3.5 2.6-15 1 1 20 15"/></symbol>
+      <symbol id="icon-photo" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2M16 13a4 4 0 1 1-8 0a4 4 0 1 1 8 0"/></symbol>
+      <symbol id="icon-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+      <symbol id="icon-exit" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15M5 9l4 1m6 0 4-1"/></symbol>
+      <symbol id="icon-hand" viewBox="0 0 24 24"><path d="M8 13V6a1.5 1.5 0 0 1 3 0v5-7a1.5 1.5 0 0 1 3 0v7-5a1.5 1.5 0 0 1 3 0v6-3a1.5 1.5 0 0 1 3 0v6a7 7 0 0 1-7 7h-1a6 6 0 0 1-4.5-2L3 15a1.5 1.5 0 0 1 2.2-2L8 15z"/></symbol>
+      <symbol id="icon-mouse" viewBox="0 0 24 24"><path d="M5 9a7 7 0 0 1 14 0v6a7 7 0 0 1-14 0ZM12 6v4"/></symbol>
+      <symbol id="icon-cycle" viewBox="0 0 24 24"><path d="M21 9a9 9 0 0 0-16-3L3 9m0-5v5h5m-5 6a9 9 0 0 0 16 3l2-3m0 5v-5h-5M10 9l5 3-5 3z"/></symbol>
+      <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></symbol>
+      <symbol id="icon-hidden" viewBox="0 0 24 24"><path d="M4 4l16 16M5 9l-3 3q5 7 12 6M9 6q8-2 13 6l-3 3"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24"><path d="M6 4L20 12 6 20Z"/></symbol>
+      <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M7 5V19M17 5V19"/></symbol>
+      <symbol id="icon-upload" viewBox="0 0 24 24"><path d="M12 16V3M6 9l6-6 6 6M3 16v4h18v-4"/></symbol>
+      <symbol id="icon-volume" viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3ZM16 9q3 3 0 6M19 6q6 6 0 12"/></symbol>
+      <symbol id="icon-bottle" viewBox="0 0 32 32">
+        <path d="M12 3h8v3h-8zM14 6c0 5-1 7-4 9-6 4-4 12 3 13h6c7-1 9-9 3-13-3-2-4-4-4-9M12 10h9M10 9l-5 6M22 11l4 5"/>
+        <path d="M13 23q1-6 7-7-1 6-7 7l-2 2M8 20q3 0 5 3M14 27q3-4 9-5"/>
+      </symbol>
+      <symbol id="icon-form-0" viewBox="0 0 64 64">
+        <path d="M7 29Q32 49 57 29M14 45Q32 56 50 45M28 54l4-3 4 3-4 4Z"/>
+        <path d="M32 8v38m-6-10 6 3 6-3M16 13l10 30m-9-10 6 2 4-4M48 13 38 43m9-10-6 2-4-4M7 22l12 17m38-17L45 39"/>
+      </symbol>
+      <symbol id="icon-form-1" viewBox="0 0 64 64">
+        <path d="M7 42Q15 17 54 14Q29 22 7 42M9 49Q31 55 56 24Q43 42 24 47M36 49l11-6M12 25l8-8"/>
+        <path d="M12 47 48 19M15 36l10 13M10 42l5 6"/>
+      </symbol>
+      <symbol id="icon-form-2" viewBox="0 0 64 64">
+        <ellipse cx="32" cy="32" rx="25" ry="10"/><ellipse cx="32" cy="32" rx="25" ry="10" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="25" ry="10" transform="rotate(120 32 32)"/>
+        <path d="m32 25 5 7-5 7-5-7z" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-form-3" viewBox="0 0 64 64">
+        <path d="M40 6 18 35h11l-6 22 23-30H34ZM11 34Q4 15 29 11M53 30Q60 49 35 53M15 18l5 1 1-4M49 46l-5-1-1 4"/>
+      </symbol>
+      <symbol id="icon-form-4" viewBox="0 0 64 64">
+        <path d="M32 6l19 9v17Q49 46 32 56 15 46 13 32V15ZM18 20v12q3 11 14 18 11-7 14-18V20"/>
+        <path d="M32 18v24M26 32l6 3 6-3m-14-6v10m16-10v10"/>
+      </symbol>
+    </g>
+  </defs>
+</svg>

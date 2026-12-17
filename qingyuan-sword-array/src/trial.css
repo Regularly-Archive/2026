@@ -1,0 +1,124 @@
+.edition{
+  border-left:1px solid #f0d7996b;padding:2px 0 2px 17px;margin-left:5px;
+  line-height:1.25;color:#f6d8a3;font-size:16px;letter-spacing:.25em
+}
+#name{text-shadow:0 2px 5px #000,0 0 22px #00171c}
+.actions{gap:12px}
+.actions #auto,.actions #clean{height:34px;width:34px;border:1px solid #e7cb916e;border-radius:50%;background:#061a23db;padding:0}
+#auto[aria-pressed=true]{box-shadow:0 0 0 1px var(--jade)}
+#enter,#claim,#guide-trial{
+  position:relative;
+  height:43px;min-width:145px;
+  background:linear-gradient(110deg,#c79d5f,#ffeeaf 34%,#e6bb79 76%,#f2cf90);
+  padding:0 14px;color:#273129;font-weight:600;letter-spacing:.11em;
+  border:1px solid #ffe3ac;box-shadow:inset 0 0 0 2px #44311835,0 0 20px #bb893e30;
+  border-radius:4px 13px;transition:filter .25s,box-shadow .25s;
+}
+#enter svg{width:26px;height:26px;color:#323924}
+#enter i{width:7px;height:7px;transform:rotate(45deg);border-style:solid;border-width:1px 1px 0 0}
+#enter:hover,#claim:hover,#guide-trial:hover{color:#122e24;filter:brightness(1.15);box-shadow:0 0 28px #e8c27844}
+#catalog button{height:auto;padding:12px 0;gap:12px}
+#catalog button div{flex:1;text-align:left}
+#catalog button strong{font-size:16px;font-weight:500}
+#catalog button span{float:right;color:var(--gold);font-size:13px;line-height:21px}
+#catalog small,#atlas>small{display:block;margin-top:6px;color:#b2ccca;font:13px/1.6 "PingFang SC","Microsoft YaHei",sans-serif}
+#atlas{width:min(566px,92vw);padding:25px 28px}
+#atlas p{margin:12px 0;font-size:13px}
+#atlas>small{margin-top:12px;font-size:11px;color:#9cb5b3;text-align:center}
+#guide-trial{height:37px;margin:12px auto;width:100%;font-size:15px}
+.shortcuts{justify-content:center}
+.trial #hint,.trial #forms,.trial #enter,.trial #auto,.trial #clean{display:none}
+.trial #cam-wrap{bottom:calc(var(--base) + 88px)}
+#leave{font-size:14px;padding:0 14px;width:auto;border-radius:25px;background:#071f25cc}
+#lesson{display:grid;text-align:center;justify-items:center;gap:10px;
+  text-shadow:0 1px 4px #001116,0 0 8px #000}
+#steps{display:flex;gap:32px;font-size:15px;color:#a2b7b8;margin-bottom:2px}
+#steps span{position:relative;letter-spacing:.12em}
+#steps span:not(:last-child):after{content:'';height:1px;width:16px;position:absolute;left:calc(100% + 7px);top:50%;background:#dbb67488}
+#steps .now{color:#ffe0a3;text-shadow:0 0 10px #ffb34b90}
+#steps .now:before{position:absolute;content:'';width:6px;height:6px;background:#ffdb8d;transform:rotate(45deg);top:-10px;left:calc(50% - 4px);box-shadow:0 0 10px #ffc35d}
+#steps .lit{color:#7ce7bf}
+#task{font-size:clamp(18px,1.5vw,25px);letter-spacing:.12em;color:#fff1cf}
+.measure{width:min(380px,68vw);height:4px;background:#abc3b638;border-radius:3px;position:relative}
+.measure:before,.measure:after{content:'';width:6px;height:6px;background:var(--gold);transform:rotate(45deg);position:absolute;top:-1px}
+.measure:before{left:-7px}.measure:after{right:-7px}
+#progress{display:block;width:100%;transform-origin:left;height:100%;background:linear-gradient(90deg,#53c9ab,#fff0b4);box-shadow:0 0 9px #75d8b7a8}
+#progress.ready{background:#ffdd7c;box-shadow:0 0 14px #ffcc6dcc}
+#advice{font:14px "PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.05em;color:#c9dedd}
+#victory{width:min(384px,90vw);padding:28px;text-align:center;background:radial-gradient(ellipse at top,#594429c9,#092022f7 60%)}
+#victory::backdrop{background:#000e1860;backdrop-filter:blur(2px)}
+#crown svg{display:block;width:85px;height:85px;margin:auto;color:var(--gold);filter:drop-shadow(0 0 10px #f6b84288)}
+#victory p{font-size:15px;line-height:1.9;color:#d2e1d5}
+#victory h2{font-size:43px;margin:14px auto;}
+#victory #crown+p{font-size:13px;color:var(--gold);margin-top:8px}
+#claim{width:100%;margin:18px 0 10px}#again{width:100%;height:32px;font-size:14px;color:#c7cebc}
+@media(max-width:1199px){
+ .edition{display:none}.actions{gap:6px}#enter{min-width:0;padding:0 10px;gap:4px}
+}
+@media(max-width:1030px){
+ #enter{font-size:13px;height:38px;gap:3px}
+ #enter i{display:none}
+ #enter svg{width:20px}
+}
+@media(max-width:830px),(max-height:540px){
+ #catalog button{gap:6px}
+ #atlas{padding:20px}
+ #catalog small{font-size:12px}
+ #catalog button strong{font-size:15px}
+ #catalog button span{font-size:12px}
+ #catalog button svg{width:29px;height:29px}
+ #enter{height:34px;font-size:13px;}
+ #lesson{gap:8px}
+ #steps{font-size:13px;gap:27px}
+ #steps span:not(:last-child):after{width:13px;left:calc(100% + 6px)}
+ #advice{font-size:12px}
+ #task{font-size:17px;letter-spacing:.04em}
+ #leave{padding:0 10px;gap:4px;font-size:12px}
+ .trial footer{bottom:var(--base)}
+}
+@media(max-width:830px) and (orientation:portrait){
+ .trial .actions{top:calc(23% + 5px);bottom:auto}
+ #leave{height:30px}
+ .trial #cam-wrap{top:30%;right:6px;height:max-content;bottom:auto;width:22vw}
+ .trial #cam-wrap:after{content:'';display:block;aspect-ratio:4/3}
+ #legend{top:18%}
+ #lesson{margin-bottom:1.4vh}
+}
+@media(max-width:365px){
+ #hint{letter-spacing:0;gap:4px;font-size:11px}
+ .actions{gap:3px}
+ #enter{padding:0 6px;letter-spacing:.04em}
+ #catalog button svg{width:24px;height:24px}
+ #task{font-size:15px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ #lesson{gap:3px}
+ #task{font-size:15px}
+ #steps{font-size:12px}
+ #advice{font-size:11px}
+ #enter{font-size:12px;padding:0 6px;height:32px}
+ #enter svg{width:16px}
+ .actions{gap:5px}
+ .measure{width:224px}
+ .trial #cam-wrap{bottom:auto}
+ #victory{padding:15px}
+ #crown svg{width:35px;height:35px}
+ #victory h2{font-size:30px;margin:6px auto}
+ #victory p{font-size:13px}
+ #claim{margin:6px 0}
+}
+@media(max-height:540px) and (max-width:758px) and (orientation:landscape){
+ body:not(.trial) .actions,body:not(.trial) #hint{bottom:calc(var(--base) + var(--orb) + 28px)}
+ .actions #auto,.actions #clean{width:31px;height:31px}
+}
+@media(max-height:650px) and (orientation:portrait){
+ header{top:10px}
+ .legend{top:16%;gap:5px}
+ #name{font-size:28px}
+ #hint,.actions{bottom:calc(var(--base) + var(--orb) + 31px)}
+}
+@media(max-width:365px) and (orientation:portrait){
+ #hint svg{width:13px;height:13px}
+ .actions #auto,.actions #clean{width:29px;height:29px}
+ #enter svg{width:17px;height:17px}
+}
