@@ -192,6 +192,8 @@ footer{position:absolute;bottom:max(var(--base),env(safe-area-inset-bottom));lef
 .volume input{width:100%;min-width:0;accent-color:var(--gold)}
 .volume output{min-width:36px;text-align:right}
 #import{width:100%;margin-top:14px;padding:10px}
+.music-local-note{margin:9px 0 0;font-size:12px;line-height:1.52;color:var(--dim)}
+#forget-music{min-height:30px;margin:3px auto 0;color:var(--gold);font-size:12px;text-decoration:underline;text-underline-offset:.25em}
 #atlas{width:min(520px,92vw);max-height:90dvh;overflow:auto;padding:30px;scrollbar-color:#dec18366 transparent;scrollbar-width:thin}
 #atlas::backdrop{background:#000a12aa;backdrop-filter:blur(6px)}
 #close,#stop-cam{position:absolute;top:15px;right:15px;width:36px;height:36px;color:var(--dim);border-radius:50%}
@@ -439,7 +441,8 @@ kbd{display:inline-block;font:13px/1.5 inherit;border:1px solid #e7cb9144;border
   pointer-events:auto;flex:none;min-width:40px;height:40px;padding:0 11px;
   border:1px solid var(--gold-edge);border-radius:22px;background:#102521e8;color:#f4dfbb;
 }
-.combat-header button:hover,.combat-header button[aria-pressed=true]{border-color:#8dd8c3;background:#264638;color:#dbfff0}
+.combat-header button:hover,.combat-header button[aria-pressed=true],
+#battle-music[aria-expanded=true],#battle-music.playing{border-color:#8dd8c3;background:#264638;color:#dbfff0}
 .combat-tools{justify-content:end;grid-column:3;grid-row:1}
 .combat-tools span{font-size:13px;white-space:nowrap}
 .combat[data-phase=intro] .combat-brand div{display:none}
@@ -536,6 +539,15 @@ kbd{display:inline-block;font:13px/1.5 inherit;border:1px solid #e7cb9144;border
 #battle-camera-dock #cam-wrap{
   z-index:5;top:77px;right:var(--gutter);bottom:auto;
   width:clamp(110px,13vw,205px);aspect-ratio:4/3;
+}
+#battle-audio-dock #audio-panel{top:66px;right:var(--gutter);z-index:7;max-height:calc(100dvh - 76px)}
+@media(max-height:540px) and (orientation:landscape){
+  #battle-audio-dock #audio-panel{top:45px;max-height:calc(100dvh - 55px)}
+}
+@media(max-width:365px) and (orientation:portrait){
+  .combat-brand h2{font-size:23px;letter-spacing:.04em}
+  .combat-header button{min-width:30px;height:31px;padding:0 5px}
+  .combat-tools{gap:4px}
 }
 @media(max-width:780px){
   #battle-launch{top:77px;padding:6px 10px;font-size:13px}
@@ -675,6 +687,8 @@ kbd{display:inline-block;font:13px/1.5 inherit;border:1px solid #e7cb9144;border
     </div>
     <label class="volume"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-volume"/></svg><input type="range" min="0" max="100" value="55" aria-label="音量"><output>55%</output></label>
     <button id="import"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-upload"/></svg>导入本地音乐</button>
+    <p id="music-local-note" class="music-local-note">导入的曲目仅保存在当前浏览器，可作为下次开战的配乐。</p>
+    <button id="forget-music" type="button" hidden>移除本地曲目</button>
     <input type="file" accept="audio/*" hidden id="file">
   </aside>
   <section class="legend" aria-live="polite" aria-atomic="true">
@@ -749,10 +763,12 @@ kbd{display:inline-block;font:13px/1.5 inherit;border:1px solid #e7cb9144;border
     </div>
     <nav class="combat-tools" aria-label="战斗工具">
       <button id="battle-camera" type="button" aria-label="开启手势" title="开启手势" aria-pressed="false"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-hand"/></svg><span>手势</span></button>
+      <button id="battle-music" type="button" aria-label="音乐设置" title="音乐设置" aria-controls="audio-panel" aria-expanded="false"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-music"/></svg><span>音乐</span></button>
       <button id="battle-sound" type="button" aria-label="开启战斗音效" title="开启战斗音效" aria-pressed="false"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-volume"/></svg><span>音效</span></button>
       <button id="battle-pause" type="button" aria-label="暂停战斗" title="暂停战斗 (Esc)" hidden><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-pause"/></svg></button>
     </nav>
   </header>
+  <div id="battle-audio-dock"></div>
   <div class="combat-vitality" id="battle-vitality" hidden>
     <div class="combat-player"><span>韩立</span> <strong id="battle-realm">炼气</strong><div id="battle-health" aria-label="护体 3 / 3"></div></div>
     <div class="combat-meter"><label for="battle-mana">灵力</label><progress id="battle-mana" value="100" max="100"></progress><span id="battle-mana-text">100/100</span></div>
@@ -798,6 +814,6 @@ kbd{display:inline-block;font:13px/1.5 inherit;border:1px solid #e7cb9144;border
 </section>
 <script type="application/json" id="forms-data">[["青竹蜂云剑", "本命七十二剑"], ["剑影分光", "青元剑诀"], ["大庚剑阵", "三十六剑"], ["辟邪神雷", "金雷破魔"], ["护体剑盾", "剑芒护身"]]</script>
 <img id="lake" src="assets/sea-6c221f7b4c56.webp" hidden alt="">
-<script defer src="assets/game-d197dab48d20.js"></script>
+<script defer src="assets/game-c9b71ba4b1ea.js"></script>
 </body>
 </html>
